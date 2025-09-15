@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "The Conversion Playbook",
+  title: "kcs landing page",
   description: "Event landing page",
 };
 
