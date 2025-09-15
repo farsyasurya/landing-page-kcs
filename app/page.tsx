@@ -196,7 +196,7 @@ export default function Home() {
       <SpeakersIntro
         speakers={[
           {
-            name: "Brooklyn Simmons",
+            name: "Brooklyn Simpson",
             role: "Design Researcher",
             img: "/hero1.png",
           },
